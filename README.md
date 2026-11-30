@@ -1,6 +1,6 @@
 # car-watch
 
-A used-car search for Liesbeth's parents (Ieper): petrol, manual with 6+ gears, Android Auto, rear camera,
+A used-car search : petrol, manual with 6+ gears, Android Auto, rear camera,
 under 4 years, max 50,000 km, max €20,000. A TypeScript scanner reads the Belgian car sites every morning and a
 small React app shows the result. **Only people on an allowlist can see the list**, and they sign in with Google.
 
